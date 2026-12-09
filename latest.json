@@ -1,6 +1,6 @@
 {
-  "version": "2.6",
-  "file": "SparesZA-Store-Manager-2.6.apk",
-  "size": 363009,
-  "notes": "New splash screen, Today cards fixed, online vs invoice sales side by side per month."
+  "version": "2.7",
+  "file": "SparesZA-Store-Manager-2.7.apk",
+  "size": 1468194,
+  "notes": "New refresh icon that spins while screens load. Instant notifications (Firebase) built in, switching on once the site side is done."
 }
