@@ -1,6 +1,6 @@
 {
-  "version": "2.10",
-  "file": "SparesZA-Store-Manager-2.10.apk",
+  "version": "2.11",
+  "file": "SparesZA-Store-Manager-2.11.apk",
   "size": 1480400,
-  "notes": "BSH Stock Manager: tick the changes you want and tap Publish selected, like Review changes on the site. Nightly automatic is gone."
+  "notes": "Order statuses are now colour coded: pending amber, processing blue, on hold orange, shipped teal, completed green, cancelled red, refunded purple, failed pink."
 }
