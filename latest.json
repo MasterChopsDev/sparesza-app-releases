@@ -1,6 +1,6 @@
 {
-  "version": "2.9",
-  "file": "SparesZA-Store-Manager-2.9.apk",
-  "size": 1476304,
-  "notes": "BSH Stock Manager: tap a part number to open its Bosch page, or My site to open it on appliancesparesza.co.za."
+  "version": "2.10",
+  "file": "SparesZA-Store-Manager-2.10.apk",
+  "size": 1480400,
+  "notes": "BSH Stock Manager: tick the changes you want and tap Publish selected, like Review changes on the site. Nightly automatic is gone."
 }
