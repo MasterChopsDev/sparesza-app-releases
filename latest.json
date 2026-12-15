@@ -1,6 +1,6 @@
 {
-  "version": "2.7",
-  "file": "SparesZA-Store-Manager-2.7.apk",
-  "size": 1468194,
-  "notes": "New refresh icon that spins while screens load. Instant notifications (Firebase) built in, switching on once the site side is done."
+  "version": "2.8",
+  "file": "SparesZA-Store-Manager-2.8.apk",
+  "size": 1476304,
+  "notes": "New BSH Stock Manager under More: Bosch, Siemens and Gaggenau stock and prices, with runs, review, apply and undo, all native."
 }
