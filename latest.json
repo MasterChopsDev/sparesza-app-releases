@@ -1,6 +1,6 @@
 {
-  "version": "2.12",
-  "file": "SparesZA-Store-Manager-2.12.apk",
+  "version": "2.13",
+  "file": "SparesZA-Store-Manager-2.13.apk",
   "size": 1480400,
-  "notes": "BSH Stock Manager: held parts now have Use Bosch stock, which reads Bosch again and sets the stock to match without changing the price, and Skip to clear the exception."
+  "notes": "Paid-order notifications now show the amount paid."
 }
