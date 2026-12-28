@@ -1,6 +1,7 @@
 {
-  "version": "2.13",
-  "file": "SparesZA-Store-Manager-2.13.apk",
-  "size": 1480400,
-  "notes": "Paid-order notifications now show the amount paid."
+    "version":  "2.14",
+    "file":  "SparesZA-Store-Manager-2.14.apk",
+    "size":  1472184,
+    "notes":  "Built on the PC with App Builder. No other changes.",
+    "commit":  "5dba7acabcd3434ccd98053c288ddf7c6556677d"
 }
