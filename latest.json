@@ -1,7 +1,7 @@
 {
-    "version":  "2.17",
-    "file":  "SparesZA-Store-Manager-2.17.apk",
+    "version":  "2.18",
+    "file":  "SparesZA-Store-Manager-2.18.apk",
     "size":  1480376,
-    "notes":  "Sales now shows the month\u0027s Ozow fees (at most 2,8% excl. VAT) under the chart.",
-    "commit":  "43eead2e9db30a0057cd8128ea0db4278bfa0464"
+    "notes":  "Sales now shows the month\u0027s total BSH sales next to the Ozow fees.",
+    "commit":  "aca0465eb41cbece42c2064f89eb70d9d31c9a47"
 }
