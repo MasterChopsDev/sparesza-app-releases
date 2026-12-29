@@ -1,7 +1,7 @@
 {
-    "version":  "2.15",
-    "file":  "SparesZA-Store-Manager-2.15.apk",
-    "size":  1476280,
-    "notes":  "Sales now has a Bosch estimated profit chart with range filters.",
-    "commit":  "2e8caaeb012a2ec806d52609581c32780331819a"
+    "version":  "2.16",
+    "file":  "SparesZA-Store-Manager-2.16.apk",
+    "size":  1480376,
+    "notes":  "Bosch profit chart: tap a bar for that period\u0027s orders and costs, tap an order for its breakdown.",
+    "commit":  "dbd3490b86845babeb3839bd3877ab2d30fe3363"
 }
