@@ -1,7 +1,7 @@
 {
-    "version":  "2.18",
-    "file":  "SparesZA-Store-Manager-2.18.apk",
+    "version":  "2.19",
+    "file":  "SparesZA-Store-Manager-2.19.apk",
     "size":  1480376,
-    "notes":  "Sales now shows the month\u0027s total BSH sales next to the Ozow fees.",
-    "commit":  "aca0465eb41cbece42c2064f89eb70d9d31c9a47"
+    "notes":  "Fixed amounts being cut off in lists with a short status pill, such as manual invoices.",
+    "commit":  "5fb50d87d2749f4bc73005e729c3844ed250faec"
 }
