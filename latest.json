@@ -1,7 +1,7 @@
 {
-    "version":  "2.14",
-    "file":  "SparesZA-Store-Manager-2.14.apk",
-    "size":  1472184,
-    "notes":  "Built on the PC with App Builder. No other changes.",
-    "commit":  "5dba7acabcd3434ccd98053c288ddf7c6556677d"
+    "version":  "2.15",
+    "file":  "SparesZA-Store-Manager-2.15.apk",
+    "size":  1476280,
+    "notes":  "Sales now has a Bosch estimated profit chart with range filters.",
+    "commit":  "2e8caaeb012a2ec806d52609581c32780331819a"
 }
