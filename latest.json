@@ -1,7 +1,7 @@
 {
-    "version":  "2.19",
-    "file":  "SparesZA-Store-Manager-2.19.apk",
+    "version":  "2.20",
+    "file":  "SparesZA-Store-Manager-2.20.apk",
     "size":  1480376,
-    "notes":  "Fixed amounts being cut off in lists with a short status pill, such as manual invoices.",
-    "commit":  "5fb50d87d2749f4bc73005e729c3844ed250faec"
+    "notes":  "Sales now shows the total estimated BSH profit for the month you tap, next to BSH sales.",
+    "commit":  "7e7d53583fc689be0ab160ed336f11b0c32820f8"
 }
