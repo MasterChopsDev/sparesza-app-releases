@@ -1,7 +1,7 @@
 {
-    "version":  "2.20",
-    "file":  "SparesZA-Store-Manager-2.20.apk",
+    "version":  "2.21",
+    "file":  "SparesZA-Store-Manager-2.21.apk",
     "size":  1480376,
-    "notes":  "Sales now shows the total estimated BSH profit for the month you tap, next to BSH sales.",
-    "commit":  "7e7d53583fc689be0ab160ed336f11b0c32820f8"
+    "notes":  "To pack \u0026 send on Today now always opens only the orders to pack, not the full list first.",
+    "commit":  "754293496362e3dbf0ee17677e737f0bd8eec338"
 }
